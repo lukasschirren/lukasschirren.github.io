@@ -1,4 +1,4 @@
-"al-khourdajie":
+"al khourdajie":
   - firstname: ["Alaa", "A."]
     url: https://scholar.google.com/citations?hl=en&user=NeUIQeAAAAAJ&view_op=list_works&sortby=pubdate
 
@@ -30,10 +30,14 @@
   - firstname: ["Pietro", "P."]
     url: https://scholar.google.com/citations?user=BOZDeS8AAAAJ&hl=en
 
-"müller":
+"muller":
   - firstname: ["Leander", "L."]
     url: https://scholar.google.com/citations?hl=en&user=oSvhJJcAAAAJ&view_op=list_works&sortby=pubdate
 
 "phommachanh":
   - firstname: ["Sounthisack", "S."]
     url: https://scholar.google.com/citations?hl=en&user=qCzhdXgAAAAJ
+
+"leonard":
+  - firstname: ["Alycia", "A."]
+    url: https://scholar.google.com/citations?user=c6zZ6B4AAAAJ&hl=en
