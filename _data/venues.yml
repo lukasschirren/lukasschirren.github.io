@@ -6,12 +6,14 @@
   url: https://www.sciencedirect.com/journal/softwarex
   color: "#1B998B"
 
+"RE":
+  url: https://www.sciencedirect.com/journal/renewable-energy
+  color: "#6A4C93"
+
 "Preprint":
   color: "#E07B00"
 
 # Reserved for future venues — uncomment and rename when used:
-# "<VenueAbbr>":
-#   color: "#6A4C93"   # plum
 # "<VenueAbbr>":
 #   color: "#D62828"   # vermilion
 # "<VenueAbbr>":
